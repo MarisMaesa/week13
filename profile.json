@@ -1,0 +1,61 @@
+{
+    "title": "Tiit Tamm - CV",
+    "firstName": "Tiit",
+    "lastName": "Tamm",
+    "age": "48",
+    "profession": "Korstnapühkija",
+    "image": "img/1.jpg",
+    "contact": [
+        {
+            "icon": "phone",
+            "info": "54545454"
+        },
+        {
+            "icon": "envelope",
+            "info": "tiit.tamm@mail.ee"
+        },
+        {
+            "icon": "map-pin",
+            "info": "Rapla, Eesti"
+        }
+    ],
+    "experience": [
+        {
+            "company": "Korsten Puhtaks OÜ",
+            "position": "Vanem-korstnapühkija",
+            "period": "2006-2025",
+            "description": "Tööülesanneteks oli klientidega suhtlemine, korstende pühkimine, tõendite väljastamine."
+        },
+        {
+            "company": "Tahmatuust OÜ",
+            "position": "Korstnapühkija",
+            "period": "2001-2006",
+            "description": "Tööülesanneteks oli endale graafiku koostamine, kliendisuhutus ja korstende hooldamine."
+        }
+    ],
+    "education": [
+        {
+            "school": "Tallinna Rakenduslik Kolledž",
+            "course": "Korstnapühkija koolitus",
+            "period": "2000-2001"
+        }
+    ],
+    "skills": [
+        {
+            "type": "Keeleoskus",
+            "list": ["Eesti", "Inglise"]
+        },
+        {
+            "type": "Arvutioskus",
+            "list": ["MS360", "Directo"]
+        },
+        {
+            "type": "Soovitajad",
+            "list": ["Tahmatuust OÜ", "Korsten Puhtaks OÜ"]
+        },
+        {
+            "type": "Täiendkoolitused",
+            "list": ["Korstnapühkijate taastõendamise kursus, korstna ladumine alustavale pottsepale"]
+        }
+    ]
+}
